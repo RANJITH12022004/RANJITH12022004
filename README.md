@@ -2,6 +2,8 @@
 
 **Software engineer · AI systems, developer tools and security-minded applications**
 
+[Portfolio](https://ranjithdasari.blog) · [LinkedIn](https://www.linkedin.com/in/ranjith-kumar-dasari) · [Email](mailto:ranjithdsr2@gmail.com)
+
 I build practical software across AI-assisted development, local-first applications and systems that need reliable execution, traceability and human control. My background is in electrical and electronics engineering, with hands-on experience in software for pharmaceutical test instruments.
 
 ## Selected projects
@@ -22,4 +24,3 @@ Java / Android · Python · C/C++ · JavaScript / TypeScript · SQLite · Linux 
 
 I'm interested in AI product and systems engineering, developer tools, applied research, forward-deployed engineering and security-focused software.
 
-[LinkedIn](https://www.linkedin.com/in/ranjith-kumar-dasari) · [Email](mailto:ranjithdsr2@gmail.com)
